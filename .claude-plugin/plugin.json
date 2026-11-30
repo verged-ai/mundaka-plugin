@@ -1,0 +1,19 @@
+{
+  "name": "mundaka",
+  "displayName": "Mundaka",
+  "version": "1.0.0",
+  "description": "Help with German bureaucracy in your AI assistant: administrative procedures, company registers, EU trade marks and domain names, answered from official sources that are named.",
+  "author": {
+    "name": "Verged CX GmbH",
+    "url": "https://verged.ai"
+  },
+  "homepage": "https://verged.ai/solutions/mundaka/",
+  "repository": "https://github.com/verged-ai/mundaka-plugin",
+  "license": "MIT",
+  "keywords": ["german-bureaucracy", "administrative-procedures", "company-register", "trade-mark-search", "domain-check"],
+  "icon": "./assets/mundaka-icon.png",
+  "documentationUrl": "https://verged.ai/solutions/mundaka/connector",
+  "supportUrl": "https://verged.ai/solutions/mundaka/support",
+  "privacyPolicyUrl": "https://verged.ai/solutions/mundaka/privacy",
+  "termsOfServiceUrl": "https://verged.ai/solutions/mundaka/terms"
+}
