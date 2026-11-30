@@ -8,7 +8,7 @@
 //   node tools/build-chatgpt.mjs
 //
 // It reads every text from listing/listing.json and the skill from
-// skills/mundaka/SKILL.md, the file the Claude bundle carries, so both
+// plugin/skills/mundaka/SKILL.md, the file the Claude bundle carries, so both
 // packages carry the same skill and the same texts. Entries are written with a
 // fixed timestamp in a fixed order, so the same sources give the same ZIP.
 
@@ -109,7 +109,7 @@ const json = (o) => Buffer.from(`${JSON.stringify(o, null, 2)}\n`, 'utf8');
 const entries = [
   ['plugin.json', json(plugin)],
   ['mcp.json', json(mcp)],
-  [listing.skill, readFileSync(join(root, listing.skill))],
+  [listing.skill, readFileSync(join(root, "plugin", listing.skill))],
   [listing.logo, readFileSync(join(root, listing.logo))],
 ];
 

@@ -11,7 +11,7 @@
   "repository": "https://github.com/verged-ai/mundaka-plugin",
   "license": "MIT",
   "keywords": ["german-bureaucracy", "administrative-procedures", "company-register", "trade-mark-search", "domain-check"],
-  "icon": "./assets/mundaka-icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://verged.ai/solutions/mundaka/connector",
   "supportUrl": "https://verged.ai/solutions/mundaka/support",
   "privacyPolicyUrl": "https://verged.ai/solutions/mundaka/privacy",
