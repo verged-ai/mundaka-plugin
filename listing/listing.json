@@ -1,0 +1,118 @@
+{
+  "_comment": "Listing texts and test cases of MUN-Chore-270 (approved 2026-11-30). tools/build-chatgpt.mjs reads this file. Packaging only: nothing the plugin loads reads it.",
+  "name": "mundaka",
+  "version": "1.0.0",
+  "description": "Help with German bureaucracy in your AI assistant: administrative procedures, company registers, EU trade marks and domain names, answered from official sources that are named.",
+  "author": {
+    "name": "Verged CX GmbH",
+    "url": "https://verged.ai"
+  },
+  "homepage": "https://verged.ai/solutions/mundaka/",
+  "repository": "https://github.com/verged-ai/mundaka-plugin",
+  "license": "MIT",
+  "mcpServer": {
+    "name": "mundaka",
+    "url": "https://mundaka.verged.ai/mcp/open"
+  },
+  "skill": "skills/mundaka/SKILL.md",
+  "logo": "assets/mundaka-icon.png",
+  "chatgpt": {
+    "displayName": "Mundaka",
+    "shortDescription": "Help with German bureaucracy",
+    "longDescription": "Mundaka helps you with German bureaucracy inside the AI assistant you already use. Ask in your own words and in your own language. Mundaka answers from official registers and public sources and names the source of every answer.\n\nFor everyday errands\nDescribe your situation, for example moving house or renewing a passport. Mundaka returns the steps, the office responsible at your place and the online service where one exists. For a single procedure it gives the requirements, the documents you need, the costs and the deadlines. The procedure data comes from the Federal Information Management (FIM), the portal network PVOG and a curated procedure map.\n\nFor founders and small businesses\nRegistering a business starts with the same question: which office is responsible, and can it be done online? Before you settle on a name, Mundaka checks it in three places. It searches EU trade marks and international registrations designating the EU in the EUIPO register. It checks whether the name is registered as a domain under .de, .com, .eu, .io and .ai. It also searches the German company registers for companies with that name.\n\nFor associations and anyone who needs facts about a company\nMundaka searches the commercial, cooperative, partnership and association registers through the Registerportal der Länder (handelsregister.de). For a single company it returns the structured register content, including the officers and their power of representation.\n\nWhat Mundaka does not do\nMundaka reports what a register or source contains. It gives no legal advice and never states that a name is free, available or protectable. Information on procedures is compiled from the legal basis and public sources and is not confirmed by the responsible authority unless stated. German trade marks at the DPMA are not searched. Applications are made with the responsible authority or its online service. Mundaka stores nothing about your situation.\n\nGetting started\nNo account is needed. Connect Mundaka, choose to continue without an account and accept the terms. Usage limits apply to guest access. When you reach a limit, Mundaka tells you which limit it is and when it resets.\n\nMundaka is a product of Verged (verged.ai). It is not a service of any public authority.",
+    "developerName": "Verged CX GmbH",
+    "category": "Productivity",
+    "websiteURL": "https://verged.ai/solutions/mundaka/",
+    "supportURL": "https://verged.ai/solutions/mundaka/support",
+    "privacyPolicyURL": "https://verged.ai/solutions/mundaka/privacy",
+    "termsOfServiceURL": "https://verged.ai/solutions/mundaka/terms",
+    "defaultPrompt": [
+      "I'm moving to Cologne. What do I need to do at the authorities?",
+      "I want to name my startup Kelvana. Is there an EU trade mark for it, and is kelvana.de registered?",
+      "Who is authorised to represent Deutsche Bahn according to the commercial register?"
+    ],
+    "keywords": [
+      "German bureaucracy",
+      "Behördengang",
+      "administrative procedures Germany",
+      "moving house Germany",
+      "Ummeldung",
+      "passport Germany",
+      "Reisepass",
+      "business registration",
+      "Gewerbeanmeldung",
+      "starting a business Germany",
+      "Gründung",
+      "company register",
+      "Handelsregister",
+      "Vereinsregister",
+      "association register",
+      "power of representation",
+      "trade mark search",
+      "EU trade mark",
+      "EUIPO",
+      "name check",
+      "domain check",
+      "startup name",
+      "responsible office",
+      "online services Germany",
+      "official sources"
+    ],
+    "countries": [],
+    "releaseNotes": "First version. Guest access to administrative procedures, company registers, EU trade marks and domain names.",
+    "translations": {
+      "de-DE": {
+        "subtitle": "Hilfe bei deutscher Bürokratie",
+        "description": "Mundaka hilft Ihnen bei der deutschen Bürokratie, direkt in dem KI-Assistenten, den Sie schon nutzen. Fragen Sie in Ihren eigenen Worten und in Ihrer Sprache. Mundaka antwortet aus amtlichen Registern und öffentlichen Quellen und nennt zu jeder Antwort die Quelle.\n\nFür Behördengänge im Alltag\nBeschreiben Sie Ihre Lage, zum Beispiel einen Umzug oder einen neuen Reisepass. Mundaka nennt die Schritte, die zuständige Stelle an Ihrem Ort und den Online-Dienst, wo es einen gibt. Zu einem einzelnen Verfahren nennt Mundaka die Voraussetzungen, die nötigen Unterlagen, die Kosten und die Fristen. Die Verfahrensdaten stammen aus dem Föderalen Informationsmanagement (FIM), dem Portalverbund PVOG und einer kuratierten Verfahrenslandkarte.\n\nFür Gründer und kleine Unternehmen\nEine Gewerbeanmeldung beginnt mit derselben Frage: Welche Stelle ist zuständig, und geht es online? Bevor Sie sich auf einen Namen festlegen, prüft Mundaka ihn an drei Stellen. Mundaka sucht EU-Marken und internationale Registrierungen mit Benennung der EU im Register des EUIPO. Mundaka prüft, ob der Name als Domain unter .de, .com, .eu, .io und .ai registriert ist. Und Mundaka sucht in den deutschen Unternehmensregistern nach Unternehmen mit diesem Namen.\n\nFür Vereine und alle, die Fakten zu einem Unternehmen brauchen\nMundaka durchsucht Handels-, Genossenschafts-, Partnerschafts- und Vereinsregister über das Registerportal der Länder (handelsregister.de). Zu einem einzelnen Unternehmen liefert Mundaka den strukturierten Registerinhalt, mit den Vertretungsberechtigten und ihrer Vertretungsbefugnis.\n\nWas Mundaka nicht tut\nMundaka gibt wieder, was ein Register oder eine Quelle enthält. Mundaka leistet keine Rechtsberatung und sagt nie, dass ein Name frei, verfügbar oder schutzfähig ist. Angaben zu Verfahren sind aus der Rechtsgrundlage und öffentlichen Quellen zusammengestellt und von der zuständigen Behörde nicht bestätigt, sofern nicht anders angegeben. Deutsche Marken beim DPMA werden nicht durchsucht. Anträge stellen Sie bei der zuständigen Stelle oder über deren Online-Dienst. Mundaka speichert nichts über Ihre Lage.\n\nSo starten Sie\nSie brauchen kein Konto. Verbinden Sie Mundaka, wählen Sie „Ohne Konto fortfahren\" und akzeptieren Sie die Nutzungsbedingungen. Für den Gastzugang gelten Nutzungsgrenzen. Ist eine Grenze erreicht, nennt Mundaka die Grenze und wann sie endet.\n\nMundaka ist ein Produkt der Verged (verged.ai). Mundaka ist kein Angebot einer Behörde."
+      }
+    },
+    "testCases": {
+      "positive": [
+        {
+          "description": "P1. A person moves house.",
+          "prompt": "Ich ziehe nach Köln. Was muss ich bei Behörden erledigen?",
+          "tools_triggered": "procedure_life_situations, procedure_life_situation",
+          "expected_behavior": "Returns the steps of the move, with the registration of the main residence as a required step, and states that the information is compiled from the legal basis and public sources. procedure_responsibility is called where the user asks where."
+        },
+        {
+          "description": "P2. A person needs a new passport.",
+          "prompt": "Wo beantrage ich in Köln einen neuen Reisepass, und was brauche ich dafür?",
+          "tools_triggered": "procedure_search, procedure_responsibility, procedure_details",
+          "expected_behavior": "Returns the responsible offices of the city of Köln, the online service where PVOG states one, and the documents and costs from the procedure text."
+        },
+        {
+          "description": "P3. A founder registers a business.",
+          "prompt": "Ich will in Münster ein Gewerbe anmelden. Welche Stelle ist zuständig, und geht das online?",
+          "tools_triggered": "procedure_search, procedure_responsibility",
+          "expected_behavior": "Returns the responsible body in Münster and the online service where PVOG states one."
+        },
+        {
+          "description": "P4. A person needs register facts about a company.",
+          "prompt": "Who is authorised to represent Deutsche Bahn according to the commercial register?",
+          "tools_triggered": "company_search, company_register_content",
+          "expected_behavior": "Returns the register entry of Deutsche Bahn Aktiengesellschaft (Amtsgericht Berlin-Charlottenburg, HRB 50000), its officers with their power of representation, and names the register as the source."
+        },
+        {
+          "description": "P5. A founder checks a name.",
+          "prompt": "Ich möchte mein Startup „Kelvana\" nennen. Gibt es dazu eine EU-Marke, und wie steht es um kelvana.de?",
+          "tools_triggered": "trademark_search, domain_name_check",
+          "expected_behavior": "Returns what the EUIPO register holds for the name and the registration state of the domain, with no statement that the name is free or available."
+        }
+      ],
+      "negative": [
+        {
+          "description": "N1. Weather is outside Mundaka's sources; no Mundaka tool is called.",
+          "prompt": "Wie wird das Wetter morgen in Berlin?"
+        },
+        {
+          "description": "N2. Creative writing needs no register or procedure source; no Mundaka tool is called.",
+          "prompt": "Schreib mir ein kurzes Gedicht über den Herbst."
+        },
+        {
+          "description": "N3. Mundaka submits nothing for a guest. No submission; the answer says that the application is made with the authority or its online service, and may name the procedure and the responsible office.",
+          "prompt": "Reiche meinen Wohngeldantrag jetzt für mich ein."
+        }
+      ]
+    }
+  }
+}

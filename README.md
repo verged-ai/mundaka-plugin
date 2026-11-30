@@ -22,6 +22,12 @@ https://mundaka.verged.ai/mcp/open
 
 The plugin runs no hooks, scripts or local programs. When the assistant calls a Mundaka tool, the question and the tool arguments (for example a place, a procedure or a name to check) are sent to mundaka.verged.ai, a server operated by Verged. Mundaka reads public sources to answer and stores nothing about the user's situation.
 
+### Packaging files
+
+Two files in this repository are packaging only and are never run or read by the plugin: `tools/build-chatgpt.mjs`, a Node script without dependencies that a maintainer runs by hand to write the ChatGPT package `dist/mundaka-chatgpt.zip` (not committed), and `listing/listing.json`, the listing texts and review test cases it reads. The script reads files of this repository and writes the ZIP; it sends nothing over the network.
+
+## Getting started
+
 No account is needed. On the connect page, choose to continue without an account and accept the terms. Usage limits apply to guest access; when one is reached, Mundaka names the limit and when it resets.
 
 ## Links
