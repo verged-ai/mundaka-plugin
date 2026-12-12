@@ -7,20 +7,16 @@ Mundaka helps people in Germany with the bureaucracy of everyday life, inside th
 ## What the plugin does
 
 - **Errands at German authorities.** The steps of a life situation such as moving house or renewing a passport, the office responsible at a place, the online service where one exists, and the requirements, documents, costs and deadlines of a single procedure. Sources: the Federal Information Management (FIM), the portal network PVOG and a curated procedure map.
-- **Name checks.** EU trade marks and international registrations designating the EU in the EUIPO register, domain names under .de, .com, .eu, .io and .ai, and the German company registers.
-- **Company facts.** Commercial, cooperative, partnership and association registers through the Registerportal der Länder (handelsregister.de), including officers and their power of representation.
+- **Name checks.** EU trade marks and international registrations designating the EU in the EUIPO register, domain names under the endings de, com, eu, io and ai, and the German company registers.
+- **Company facts.** Commercial, cooperative, partnership and association registers through the Registerportal der Länder, including officers and their power of representation.
 
 Mundaka reports what a source contains. It gives no legal advice, never states that a name is free, available or protectable, and submits no application.
 
 ## What the plugin contains and connects to
 
-The plugin holds one skill (`skills/mundaka/SKILL.md`), which tells the assistant when to use Mundaka and where to start, and one remote MCP server in `.mcp.json`:
+The plugin holds one skill, which tells the assistant when to use Mundaka and where to start, and connects the assistant to the Mundaka server, a remote server operated by Verged.
 
-```
-https://mundaka.verged.ai/mcp/open
-```
-
-The plugin runs no hooks, scripts or local programs. When the assistant calls a Mundaka tool, the question and the tool arguments (for example a place, a procedure or a name to check) are sent to mundaka.verged.ai, a server operated by Verged. Mundaka reads public sources to answer and stores nothing about the user's situation.
+Nothing runs on the user's computer. When the assistant calls a Mundaka tool, the question and the tool arguments (for example a place, a procedure or a name to check) are sent to the Mundaka server. Mundaka reads public sources to answer and stores nothing about the user's situation.
 
 ## Getting started
 
@@ -28,12 +24,12 @@ No account is needed. On the connect page, choose to continue without an account
 
 ## Links
 
-- Terms of use: https://verged.ai/solutions/mundaka/terms
-- Privacy policy: https://verged.ai/solutions/mundaka/privacy
-- Support: https://verged.ai/solutions/mundaka/support
-- Documentation: https://verged.ai/solutions/mundaka/connector
+- [Terms of use](https://verged.ai/solutions/mundaka/terms)
+- [Privacy policy](https://verged.ai/solutions/mundaka/privacy)
+- [Support](https://verged.ai/solutions/mundaka/support)
+- [Documentation](https://verged.ai/solutions/mundaka/connector)
 
-Mundaka is a product of Verged (verged.ai) and is not a service of any public authority.
+Mundaka is a product of Verged and is not a service of any public authority.
 
 ## License
 
