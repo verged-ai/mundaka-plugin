@@ -18,6 +18,10 @@ The plugin holds one skill, which tells the assistant when to use Mundaka and wh
 
 Nothing runs on the user's computer. When the assistant calls a Mundaka tool, the question and the tool arguments (for example a place, a procedure or a name to check) are sent to the Mundaka server. Mundaka reads public sources to answer and stores nothing about the user's situation.
 
+## What the tools can change
+
+All tools of the Mundaka server only read, except one. The tool account_delete deletes the user's own Mundaka account or guest access, with its sessions, tokens and usage records. This cannot be undone. No tool sends messages, publishes content, makes payments or changes anyone else's access.
+
 ## Getting started
 
 No account is needed. On the connect page, choose to continue without an account and accept the terms. Usage limits apply to guest access; when one is reached, Mundaka names the limit and when it resets.
