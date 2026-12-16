@@ -1,7 +1,7 @@
 {
   "_comment": "Listing texts and test cases of MUN-Chore-270 (approved 2026-11-30). tools/build-chatgpt.mjs reads this file. Packaging only: nothing the plugin loads reads it.",
   "name": "mundaka",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Help with German bureaucracy in your AI assistant: administrative procedures, company registers, EU trade marks and domain names, answered from official sources that are named.",
   "author": {
     "name": "Verged CX GmbH",
@@ -59,7 +59,7 @@
       "official sources"
     ],
     "countries": [],
-    "releaseNotes": "First version. Guest access to administrative procedures, company registers, EU trade marks and domain names.",
+    "releaseNotes": "The two tools that take a life situation accept a reduced list of facts and return no personal details. No other change.",
     "translations": {
       "de-DE": {
         "subtitle": "Hilfe bei deutscher Bürokratie",
